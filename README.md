@@ -4,6 +4,7 @@
 
 I like turning ideas into working projects, from Python programs to animated websites.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-49C5B6?style=for-the-badge&logo=vercel&logoColor=white)](https://kartikeyadav.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kartikeyadav)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kartikeonly)
 
@@ -21,8 +22,8 @@ I like turning ideas into working projects, from Python programs to animated web
 | Project | About | Tech |
 |---|---|---|
 | [Expense-Budget-Analyzer](https://github.com/kartike-yadav/Expense-Budget-Analyzer) | Team project to track student expenses and budgets | Python |
-| [Expense Analyzer (Web)](https://github.com/kartike-yadav/Expense-budget-analyzer-Nextjs) | Student expense and budget tracker for the web | Next.js, Supabase |
-| [Portfolio](https://github.com/kartike-yadav/Portfolio) | My personal portfolio website | JavaScript |
+| [Expense Analyzer (Web)](https://github.com/kartike-yadav/Expense-budget-analyzer-Nextjs) | Student expense and budget tracker for the web · **[🔗 Live Demo](https://expensebudgetanalyser.vercel.app/)** | Next.js, Supabase |
+| [Portfolio](https://github.com/kartike-yadav/Portfolio) | My personal portfolio website · **[🔗 Live Demo](https://kartikeyadav.vercel.app/)** | JavaScript |
 | [Simple-Heart](https://github.com/kartike-yadav/Simple-Heart) | A small creative Python project | Python |
 | [Lily-Flower](https://github.com/kartike-yadav/Lily-Flower) | A small creative project | Creative coding |
 
